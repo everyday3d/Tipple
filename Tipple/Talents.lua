@@ -100,6 +100,18 @@ elseif GameTooltip and GameTooltip.HookScript then
     pcall(GameTooltip.HookScript, GameTooltip, "OnTooltipSetUnit", function() pcall(OnTooltip) end)
 end
 
+-- the game builds a tooltip once: build it again when Shift goes down or comes up, so the longer lines show at once
+local keys = CreateFrame("Frame")
+pcall(keys.RegisterEvent, keys, "MODIFIER_STATE_CHANGED")
+keys:SetScript("OnEvent", function(_, _, key)
+    if type(key) ~= "string" or not key:find("SHIFT") or addon.Quiet() or not GameTooltip:IsShown() then return end
+    local unit = TipUnit()
+    local item = GameTooltip.GetItem and select(2, GameTooltip:GetItem())
+    if not (unit or item) then return end
+    if GameTooltip.RefreshData then pcall(GameTooltip.RefreshData, GameTooltip)
+    elseif unit then pcall(GameTooltip.SetUnit, GameTooltip, unit) end
+end)
+
 -- /tipple spec check: what the library can say about my target
 local prev = addon.HandleExtraCommand
 function addon:HandleExtraCommand(cmd, rest)

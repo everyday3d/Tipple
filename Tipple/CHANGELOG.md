@@ -1,5 +1,10 @@
 # Tipple changelog
 
+## 0.1.1
+
+### Fixed
+- Pressing Shift while already pointing at something now shows the talents and the longer lists at once.
+
 ## 0.1.0
 
 ### New
