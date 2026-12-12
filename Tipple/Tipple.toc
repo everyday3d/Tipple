@@ -1,0 +1,33 @@
+## Interface: 16001
+## Title: Tipple
+## Notes: Glass tooltips that tell you more: where items come from, what they make and sell for, how many you have, a player's spec and talents.
+## Version: 0.1.0
+## Author: everyday3d
+## License: GPL-3.0-or-later
+## X-Curse-Project-ID: 1870015
+## IconTexture: Interface\AddOns\Tipple\media\icon
+## SavedVariables: TippleDB, LibTippleDB
+## OptionalDeps: ForeverLazy, LazyBags, GlassSkin
+
+# lib-tipple: facts about things, and tooltip lines for any addon (global LibTipple)
+libs\LibTipple\Data.lua
+libs\LibTipple\data\Items.lua
+libs\LibTipple\data\Npcs.lua
+libs\LibTipple\data\Objects.lua
+libs\LibTipple\data\Quests.lua
+libs\LibTipple\data\Zones.lua
+libs\LibTipple\data\Extra1.lua
+libs\LibTipple\Lib.lua
+libs\LibTipple\Recipes.lua
+# lib-tippleTalent: what talents a player took (global LibTippleTalent)
+libs\LibTippleTalent\Talent.lua
+
+Core.lua
+Glass.lua
+Inventory.lua
+ItemHelp.lua
+UpdateCheck.lua
+Notes.lua
+Facts.lua
+Talents.lua
+Options.lua

@@ -1,0 +1,5 @@
+Tipple credits
+
+Quest, NPC, object, item and drop data come from Questie (GPL-3.0): https://github.com/Questie/Questie
+
+Tipple is under the GPL-3.0 licence (see LICENSE). Its logo and icon are its own drawing.

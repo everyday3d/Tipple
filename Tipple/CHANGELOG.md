@@ -1,0 +1,13 @@
+# Tipple changelog
+
+## 0.1.0
+
+### New
+- **Keep or sell:** an item says when a quest or one of your recipes wants it, and grey junk nothing wants says it is safe to sell.
+- **Where it comes from:** who drops it and how often, where it is found, who sells it, and which quests want it.
+- **Crafting and prices:** what this character can craft with it, and what a vendor pays.
+- **Your stock:** how many you have in bags, bank, mail and on your other characters.
+- **Players:** their spec, and with Shift held the talents they took.
+- **Your notes** on players, creatures and items: `/tipple note`.
+- **Glass tooltips** with rounded corners, edged in the colour of what you point at.
+- With Forever Lazy installed, Tipple steps aside unless you type `/tipple override on`.

@@ -1,0 +1,3 @@
+-- lib-tipple's shelves. The data\*.lua files (shared with Forever Lazy) fill them: each record is text, parsed when asked for.
+local ADDON, ns = ...
+ns.dataset = { quests = {}, npcs = {}, objects = {}, items = {}, fields = {}, count = {} }
