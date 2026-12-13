@@ -1,5 +1,10 @@
 # Tipple changelog
 
+## 0.1.3
+
+### Changed
+- **Shorter tooltips:** what drops it, what holds it and who sells it are one line each with a count. Hold Shift for the names.
+
 ## 0.1.2
 
 Fully restart the game after updating (this version adds a new file).
