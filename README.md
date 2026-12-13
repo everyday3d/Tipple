@@ -15,3 +15,8 @@ Glass tooltips that tell you what to do with things, for WoW Forever.
 Want the whole package? [Forever Lazy](https://www.curseforge.com/wow/addons/foreverlazy).
 
 License: GPL-3.0-or-later. Data credits in CREDITS.txt.
+
+## Something not working?
+
+Type `/tipple debug` in chat. It prints your version and any errors from this addon since you logged in. Do the thing that goes wrong, then type it. Screenshot the lines and send them with your report.
+
