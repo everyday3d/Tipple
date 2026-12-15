@@ -1,5 +1,13 @@
 # Tipple changelog
 
+## 0.1.4
+
+Fully restart the game after updating.
+
+### New
+- Quest data rebuilt from QuestieDB 1.1.15.
+- After an update, what changed is shown in chat, once.
+
 ## 0.1.3
 
 ### Changed

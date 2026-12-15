@@ -1,12 +1,13 @@
 ## Interface: 16001
 ## Title: Tipple
 ## Notes: Glass tooltips that tell you more: where items come from, what they make and sell for, how many you have, a player's spec and talents.
-## Version: 0.1.3
+## Version: 0.1.4
+## X-Whats-New: 0.1.4 | Fresh quest data from QuestieDB 1.1.15.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1870015
 ## IconTexture: Interface\AddOns\Tipple\media\icon
-## SavedVariables: TippleDB, LibTippleDB
+## SavedVariables: TippleDB, LibTippleDB, TippleSeen
 ## OptionalDeps: ForeverLazy, LazyBags, GlassSkin
 
 # lib-tipple: facts about things, and tooltip lines for any addon (global LibTipple)
