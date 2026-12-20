@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Tipple
 ## Notes: Glass tooltips that tell you more: where items come from, what they make and sell for, how many you have, a player's spec and talents.
-## Version: 0.1.4
-## X-Whats-New: 0.1.4 | Fresh quest data from QuestieDB 1.1.15.
+## Version: 0.1.5
+## X-Whats-New: 0.1.5 | One What's new window for all of my addons: type /tipple new. Restart the game.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1870015
@@ -11,6 +11,7 @@
 ## OptionalDeps: ForeverLazy, LazyBags, GlassSkin
 
 # lib-tipple: facts about things, and tooltip lines for any addon (global LibTipple)
+WhatsNew.lua
 Debug.lua
 libs\LibTipple\Data.lua
 libs\LibTipple\data\Items.lua
