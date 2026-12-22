@@ -1,5 +1,10 @@
 # Tipple changelog
 
+## 0.1.6
+
+### Changed
+- Quest, creature and item data updated from QuestieDB 1.1.16.
+
 ## 0.1.5
 
 Fully restart the game after updating (this version adds a new file).
