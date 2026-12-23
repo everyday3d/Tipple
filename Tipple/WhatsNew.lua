@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.1.7", changes = {
+        "Tooltips no longer trip over names the game hides from addons.",
+    } },
     { version = "0.1.6", changes = {
         "Quest, creature and item data updated from QuestieDB 1.1.16.",
     } },

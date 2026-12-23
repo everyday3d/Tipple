@@ -1,5 +1,10 @@
 # Tipple changelog
 
+## 0.1.7
+
+### Fixed
+- Tooltips no longer trip over names the game hides from addons.
+
 ## 0.1.6
 
 ### Changed
