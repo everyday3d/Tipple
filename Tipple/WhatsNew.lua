@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.2.0", changes = {
+        "The options page has a new look: a title band, a switch for each setting and teal buttons.",
+        "Fully quit and restart the game after updating (there is a new file).",
+    } },
     { version = "0.1.8", changes = {
         "Quest data rebuilt from QuestieDB 1.1.17.",
         "Item tooltips skip a line the game hides from addons.",
@@ -27,8 +31,5 @@ ns.NewsData = {
     { version = "0.1.2", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "/tipple debug: prints your version and any errors from the addon since you logged in, ready to screenshot for a bug report.",
-    } },
-    { version = "0.1.1", changes = {
-        "Pressing Shift while already pointing at something now shows the talents and the longer lists at once.",
     } },
 }
