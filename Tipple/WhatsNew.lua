@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.1.8", changes = {
+        "Quest data rebuilt from QuestieDB 1.1.17.",
+        "Item tooltips skip a line the game hides from addons.",
+    } },
     { version = "0.1.7", changes = {
         "Tooltips no longer trip over names the game hides from addons.",
     } },
@@ -26,15 +30,5 @@ ns.NewsData = {
     } },
     { version = "0.1.1", changes = {
         "Pressing Shift while already pointing at something now shows the talents and the longer lists at once.",
-    } },
-    { version = "0.1.0", changes = {
-        "Keep or sell: an item says when a quest or one of your recipes wants it, and grey junk nothing wants says it is safe to sell.",
-        "Where it comes from: who drops it and how often, where it is found, who sells it, and which quests want it.",
-        "Crafting and prices: what this character can craft with it, and what a vendor pays.",
-        "Your stock: how many you have in bags, bank, mail and on your other characters.",
-        "Players: their spec, and with Shift held the talents they took.",
-        "Your notes on players, creatures and items: /tipple note.",
-        "Glass tooltips with rounded corners, edged in the colour of what you point at.",
-        "With Forever Lazy installed, Tipple steps aside unless you type /tipple override on.",
     } },
 }

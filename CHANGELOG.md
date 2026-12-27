@@ -1,5 +1,13 @@
 # Tipple changelog
 
+## 0.1.8
+
+### Changed
+- Quest data rebuilt from QuestieDB 1.1.17.
+
+### Fixed
+- Item tooltips skip a line the game hides from addons.
+
 ## 0.1.7
 
 ### Fixed
