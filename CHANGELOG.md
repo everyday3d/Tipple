@@ -1,5 +1,11 @@
 # Tipple changelog
 
+## 0.2.1
+
+### Changed
+- Quest data is brought up to date.
+- Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.
+
 ## 0.2.0
 
 ### Changed
