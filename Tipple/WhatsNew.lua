@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.3.0", changes = {
+        "Recipes and patterns say which of your characters can learn them, which cannot yet and which already know them. Log in on each character once.",
+    } },
     { version = "0.2.1", changes = {
         "Quest data is brought up to date.",
         "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
@@ -28,8 +31,5 @@ ns.NewsData = {
         "Fully restart the game after updating.",
         "Quest data rebuilt from QuestieDB 1.1.15.",
         "After an update, what changed is shown in chat, once.",
-    } },
-    { version = "0.1.3", changes = {
-        "Shorter tooltips: what drops it, what holds it and who sells it are one line each with a count. Hold Shift for the names.",
     } },
 }

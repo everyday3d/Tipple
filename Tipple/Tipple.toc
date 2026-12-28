@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Tipple
 ## Notes: Glass tooltips that tell you more: where items come from, what they make and sell for, how many you have, a player's spec and talents.
-## Version: 0.2.1
-## X-Whats-New: 0.2.1 | Fresh quest data and rounder corners.
+## Version: 0.3.0
+## X-Whats-New: 0.3.0 | Recipes say which of your characters can learn them.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## X-Curse-Project-ID: 1870015

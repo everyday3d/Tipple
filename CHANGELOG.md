@@ -1,5 +1,10 @@
 # Tipple changelog
 
+## 0.3.0
+
+### New
+- Recipes and patterns say which of your characters can learn them, which cannot yet and which already know them. Log in on each character once.
+
 ## 0.2.1
 
 ### Changed
