@@ -1,5 +1,10 @@
 # Tipple changelog
 
+## 0.3.1
+
+### Changed
+- Quest, creature and item data updated from QuestieDB 1.1.20.
+
 ## 0.3.0
 
 ### New

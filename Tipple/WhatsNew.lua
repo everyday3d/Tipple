@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.3.1", changes = {
+        "Quest, creature and item data updated from QuestieDB 1.1.20.",
+    } },
     { version = "0.3.0", changes = {
         "Recipes and patterns say which of your characters can learn them, which cannot yet and which already know them. Log in on each character once.",
     } },
@@ -26,10 +29,5 @@ ns.NewsData = {
         "Fully restart the game after updating (this version adds a new file).",
         "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /tipple new.",
         "A shout out to the guild Leave it to Cleaver.",
-    } },
-    { version = "0.1.4", changes = {
-        "Fully restart the game after updating.",
-        "Quest data rebuilt from QuestieDB 1.1.15.",
-        "After an update, what changed is shown in chat, once.",
     } },
 }
